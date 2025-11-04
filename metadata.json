@@ -1,0 +1,8 @@
+{
+  "name": "Gemini Cat Observer",
+  "description": "An AI-powered application that uses your camera to monitor your cat's activities. It detects when your cat is present, logs its behavior, and allows you to have a real-time conversation with a Gemini-powered assistant to get updates.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
